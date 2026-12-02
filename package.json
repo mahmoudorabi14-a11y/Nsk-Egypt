@@ -1,0 +1,14 @@
+{
+  "name": "nsk-bearings",
+  "version": "1.1.0",
+  "private": true,
+  "description": "NSK Ball Bearings dashboard - Android wrapper (Capacitor)",
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.0",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/splash-screen": "^6.0.0",
+    "@capacitor/status-bar": "^6.0.0"
+  }
+}
